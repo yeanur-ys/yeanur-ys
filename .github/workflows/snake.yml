@@ -1,0 +1,37 @@
+<!-- HEADER BANNER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,28,36,12&height=250&section=header&text=MD.%20YEANUR%20ISLAM&fontSize=48&fontAlignY=35&animation=twinkling&theme=tokyonight" width="100%" alt="Header Banner" />
+</p>
+
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vcenter=true&width=600&height=50&lines=%3E_Competitive+Programmer;%3E_CS+Student+%40+BRAC+University;%3E_Algorithmic+Problem+Solver;%3E_Building+High-Performance+Systems" alt="Typing SVG" />
+  </a>
+</p>
+
+---
+
+### ⚡ System.identity()
+
+```cpp
+#include <iostream>
+#include <vector>
+
+class Developer {
+public:
+    std::string name     = "MD. Yeanur Islam";
+    std::string role     = "Competitive Programmer & CS Undergrad @ BRACU";
+    std::string location = "Dhaka, Bangladesh";
+    
+    std::vector<std::string> core_interests = {
+        "Data Structures & Algorithms",
+        "Graph Theory & Dynamic Programming",
+        "System Optimization",
+        "Backend Architecture"
+    };
+
+    void getPhilosophy() {
+        std::cout << "Time Complexity: O(1) > O(N log N) > O(N^2)\n";
+        std::cout << "Space Complexity: Optimized to perfection.\n";
+    }
+};
