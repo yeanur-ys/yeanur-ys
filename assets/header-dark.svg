@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t">
+<title id="t">MD. Yeanur Islam. Computer science student at BRAC University, building Android apps, web platforms and data systems.</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14211f"/><stop offset="1" stop-color="#1a2d2a"/></linearGradient><clipPath id="c"><rect width="1200" height="300" rx="20"/></clipPath></defs>
+<style>.a{animation:d 36s linear infinite}.b{animation:d 52s linear infinite}@keyframes d{to{transform:translateX(-1200px)}}@media (prefers-reduced-motion:reduce){.a,.b{animation:none}}</style>
+<g clip-path="url(#c)"><rect width="1200" height="300" fill="url(#g)"/>
+<circle cx="1010" cy="104" r="46" fill="#d9a877" opacity=".28"/><circle cx="1010" cy="104" r="30" fill="#d9a877" opacity=".5"/>
+<path class="b" fill="#203a35" d="M0 214 q300.0 -22 600.0 0 q300.0 22 600.0 0 q300.0 -22 600.0 0 q300.0 22 600.0 0 V300 H0 Z"/><path class="a" fill="#274842" d="M0 238 q150.0 -18 300.0 0 q150.0 18 300.0 0 q150.0 -18 300.0 0 q150.0 18 300.0 0 q150.0 -18 300.0 0 q150.0 18 300.0 0 q150.0 -18 300.0 0 q150.0 18 300.0 0 V300 H0 Z"/><path class="b" fill="#305750" d="M0 264 q150.0 -12 300.0 0 q150.0 12 300.0 0 q150.0 -12 300.0 0 q150.0 12 300.0 0 q150.0 -12 300.0 0 q150.0 12 300.0 0 q150.0 -12 300.0 0 q150.0 12 300.0 0 V300 H0 Z"/>
+<text x="64" y="112" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="58" font-weight="650" fill="#e4efeb" letter-spacing="-.8">MD. Yeanur Islam</text>
+<text x="66" y="158" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" fill="#9dbab2">Computer science student at BRAC University, Dhaka</text></g></svg>
